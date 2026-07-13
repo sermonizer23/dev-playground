@@ -3,28 +3,28 @@ import requests
 from datetime import datetime
 
 WEBHOOK_URL = "https://gs.budy.bot/external/services/consultant/webhook/v2/run/hwhrn/0be8bb51a9914c9ca3d5bd23ad15eaf5"
-DELAY_SECONDS = 7 * 60  # 7 minutes
+DELAY_SECONDS = 1 * 60  # 1 minute
 
 # Community IDs to dispatch for
 COMMUNITY_IDS = [
-    # "4707",
+    "4707",
     "16478",
-    "4757",
+    "4757", # no active user
     "18953",
     "4729",
-    "4750",
+    "4750", # no active user
     "4733",
     "4756",  # The Savoy
-    "16412", # Bear Hollow Estates
-    "4766", # Stoneridge
-    "4722", # Hessler Heights
-    "4712", # CottonWood Estates
+    "16412", # Bear Hollow Estates , no active user
+    "4766", # Stoneridge , no active user
+    "4722", # Hessler Heights , no active user
+    "4712", # CottonWood Estates , no active user
 ]
 
 # Common config variables sent to the workflow
 CONFIG_VARIABLES = {
     "netScoreThreshold": 0,
-    "maxProspectsPerCounselor": 5,
+    "maxProspectsPerCounselor": 3,
     "lookaheadDays": 30,
     "cooldownDays": 90,
     "dispatchSleepMinutes": 0.1,

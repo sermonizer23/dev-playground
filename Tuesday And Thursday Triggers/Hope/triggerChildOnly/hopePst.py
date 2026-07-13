@@ -9,7 +9,7 @@ WITHIN_BATCH_SPACING_SECONDS = 120  # 2 minutes between triggers in the same bat
 
 # Community IDs to dispatch for
 COMMUNITY_IDS = [
-    "16478",
+    # "16478",
     "18953",
     "4746",
     # "4715",
@@ -64,8 +64,8 @@ def trigger_webhook(payload: dict, community_id: str) -> None:
 
 
 def main() -> None:
-    # Start time: June 4, 2026 at 5:30 AM Pacific (local Mac time)
-    target = datetime(2026, 6, 4, 5, 30, 0)
+    # Start time: July 9, 2026 at 5:30 AM Pacific (local Mac time)
+    target = datetime(2026, 7, 9, 5, 30, 0)
     now = datetime.now()
     if now < target:
         sleep_seconds = (target - now).total_seconds()

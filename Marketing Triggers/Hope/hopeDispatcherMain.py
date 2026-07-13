@@ -25,7 +25,7 @@ COMMUNITY_IDS = [
 # Common config variables sent to the workflow
 CONFIG_VARIABLES = {
     "maxProspects": 4,
-    "digitalTouchNetScoreLt": 0,
+    "digitalTouchNetScoreLt": 5,
     "includeScoreBreakdown": True,
 }
 
@@ -52,8 +52,8 @@ def trigger_webhook(payload: dict, community_id: str) -> None:
 
 
 def main() -> None:
-    # Start time: June 4, 2026 at 7:00 AM Pacific (local Mac time)
-    target = datetime(2026, 6, 4, 7, 0, 0)
+    # Start time: July 9, 2026 at 7:00 AM Pacific (local Mac time)
+    target = datetime(2026, 7, 9, 7, 0, 0)
 
     now = datetime.now()
     if now < target:
