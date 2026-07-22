@@ -12,19 +12,19 @@ COMMUNITY_IDS = [
     "4729",
     "4736",
     "4725","4770",
-    # "4728",
+    "4728",
     "4753",
-    # "4772",
+    "4772",
     "11364",
     "4707",
     # "4758",
     # "11363",
     "4713",
     # "4711",
-    # "4750",
+    "4750",
     "4737",
     # "4717",
-    # "4731",
+    "4731",
     "4724",
     "4742",
     "4701",
@@ -32,7 +32,7 @@ COMMUNITY_IDS = [
     # "4745",
     "4763",
     # "4755",
-    # "4733",
+    "4733",
     # "4697",
     "4748",
     "4734",
@@ -74,8 +74,8 @@ def trigger_webhook(payload: dict, community_id: str) -> None:
 
 
 def main() -> None:
-    # Start time: July 9, 2026 at 3:30 AM Pacific (local Mac time)
-    target = datetime(2026, 7, 9, 3, 30, 0)
+    # Start time: July 21, 2026 at 3:30 AM Pacific (local Mac time)
+    target = datetime(2026, 7, 21, 3, 30, 0)
 
     now = datetime.now()
     if now < target:
