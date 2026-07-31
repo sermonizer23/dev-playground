@@ -64,8 +64,8 @@ COMMUNITY_IDS = [
 CONFIG_VARIABLES = {
     "netScoreThreshold": 0,
     "maxProspectsPerCounselor": 5,
-    "lookaheadDays": 30,
-    "cooldownDays": 90,
+    "lookaheadDays": 7,
+    "cooldownDays": 180,
     "dispatchSleepMinutes": 0.1,
     "crmBaseUrl" : "https://crm.welcomehomesoftware.com/",
     "mailKind": "MAILGUN",
