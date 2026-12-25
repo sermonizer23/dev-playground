@@ -3,7 +3,7 @@ import requests
 from datetime import datetime
 
 WEBHOOK_URL = "https://gs.budy.bot/external/services/consultant/webhook/v2/run/hwhrn/e99193c28b9b44cc8dff86ec8037be57"
-DELAY_SECONDS = 10 * 60  # 10 minutes
+DELAY_SECONDS = 2 * 60  # 2 minutes
 BATCH_SIZE = 3
 WITHIN_BATCH_SPACING_SECONDS = 120  # 2 minutes between triggers in the same batch
 
@@ -58,8 +58,8 @@ def trigger_webhook(payload: dict, community_id: str) -> None:
 
 
 def main() -> None:
-    # Start time: july 29, 2026 at 5:30 AM Pacific (local Mac time) 
-    target = datetime(2026, 7, 29, 5, 30, 0)
+    # Start time: Sep 8, 2026 at 5:30 AM Pacific (local Mac time) 
+    target = datetime(2026, 9, 8, 5, 30, 0)
 
     now = datetime.now()
     if now < target:

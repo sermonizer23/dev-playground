@@ -63,8 +63,8 @@ def trigger_webhook(payload: dict, community_id: str) -> None:
 
 
 def main() -> None:
-    # Start time: July 2, 2026 at 2:00 AM Pacific (local Mac time)
-    target = datetime(2026, 7, 2, 2, 0, 0)
+    # Start time: oct 22, 2026 at 00:01 AM Pacific (local Mac time)
+    target = datetime(2026, 10, 22, 0, 1, 0)
 
     now = datetime.now()
     if now < target:

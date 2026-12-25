@@ -7,7 +7,30 @@ DELAY_SECONDS = 5 * 60  # 5 minutes
 
 # Community IDs to dispatch for
 COMMUNITY_IDS = [
-    "16478",
+    "4701",
+            "4730",
+            "4737",
+            "11364",
+            "4770",
+            "4712",
+            "4766",
+            "4729",
+            "4733",
+            "4734",
+            "4768",
+            "4713",
+            "4736",
+            "4742",
+            "4753",
+            "4707",
+            "4741",
+            "4756",
+            "4728",
+            "4731",
+            "4750",
+            "4715",
+            "18953",
+            "16412",
 ]                   
 
 # Common config variables sent to the workflow
@@ -15,7 +38,7 @@ CONFIG_VARIABLES = {
     "netScoreThreshold": 0,
     "maxProspectsPerCounselor": 5,
     "lookaheadDays": 7,
-    "cooldownDays": 180,
+    "cooldownDays": 140,
     "dispatchSleepMinutes": 0.1,
     "crmBaseUrl" : "https://crm.welcomehomesoftware.com/",
     "mailKind": "MAILGUN",
@@ -63,7 +86,7 @@ def main() -> None:
     for idx, community_id in enumerate(COMMUNITY_IDS, start=1):
         payload = {
             "communityId": community_id,
-            "dryRun": True,
+            "dryRun": False,
             "pickBasedOnTaggingTrue": True,
             "mode":"pickForDispatchOnly",
             "configVariables": CONFIG_VARIABLES,

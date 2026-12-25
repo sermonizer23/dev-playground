@@ -47,8 +47,8 @@ def trigger_webhook(payload: dict, index: int) -> None:
     resp.raise_for_status()
 
 def main():
-    # Start time: May 5, 2026 at 4:00 AM Pacific (local Mac time)
-    target = datetime(2026, 5, 5, 4, 0, 0)
+    # Start time: oct 27, 2026 at 4:00 AM Pacific (local Mac time)
+    target = datetime(2026, 10, 27, 4, 0, 0)
 
     now = datetime.now()
     if now < target:
